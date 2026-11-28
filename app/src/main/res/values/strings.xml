@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Avent Sportif</string>
+    <string name="heading">LE CALENDRIER DE L’AVENT</string>
+    <string name="today">DÉFI DU JOUR</string>
+    <string name="before_title">Bientôt l’Avent !</string>
+    <string name="before_message">Le calendrier n’est pas encore ouvert. Revenez le 1er décembre pour découvrir votre premier défi.</string>
+    <string name="after_title">Bravo pour cette édition !</string>
+    <string name="after_message">L’Avent est terminé, à l’année prochaine pour de nouveaux défis.</string>
+    <string name="instructions">COMMENT FAIRE</string>
+    <string name="safety">À votre rythme : arrêtez en cas de douleur et adaptez le mouvement à vos capacités.</string>
+    <string name="image_description">Illustration du défi : %1$s</string>
+    <plurals name="repetitions">
+        <item quantity="one">%d répétition</item>
+        <item quantity="other">%d répétitions</item>
+    </plurals>
+    <string-array name="exercise_names">
+        <item>Burpee</item>
+        <item>Squat sauté</item>
+        <item>Pompes</item>
+        <item>Fentes alternées</item>
+        <item>Gainage planche</item>
+        <item>Montées de genoux</item>
+        <item>Ponts fessiers</item>
+        <item>Jumping jacks</item>
+        <item>Squats sur la pointe des pieds</item>
+        <item>Extensions mollets</item>
+        <item>Crunchs</item>
+        <item>Oiseau au sol</item>
+        <item>Fentes arrière</item>
+        <item>Pas latéraux en squat</item>
+        <item>Grimpeurs</item>
+        <item>Levers de jambe latéraux</item>
+        <item>Pompes sur les genoux</item>
+        <item>Fentes latérales</item>
+        <item>Relevés de bassin une jambe</item>
+        <item>Squats avec pause</item>
+        <item>Touchers d’épaules en planche</item>
+        <item>Patineurs</item>
+        <item>Squats et coups de poing</item>
+        <item>Squats de fin d’année</item>
+    </string-array>
+    <string-array name="exercise_descriptions">
+        <item>Accroupissez-vous, posez les mains au sol puis reculez les pieds en planche. Ramenez-les et redressez-vous. Gardez le dos gainé ; marchez plutôt que sauter si besoin.</item>
+        <item>Descendez en squat, pieds à largeur des épaules, puis sautez doucement. Réceptionnez-vous genoux souples. Sans saut, montez sur la pointe des pieds.</item>
+        <item>Mains sous les épaules, corps aligné, fléchissez les bras puis repoussez le sol. Gardez le ventre engagé ; posez les genoux si nécessaire.</item>
+        <item>Faites un pas en avant et fléchissez les deux jambes, puis revenez debout. Gardez le buste droit et le genou avant dans l’axe du pied. Faites le nombre indiqué sur chaque jambe.</item>
+        <item>Sur les avant-bras et les pointes de pieds, alignez épaules, bassin et talons sans creuser le dos. Une répétition correspond à une seconde ; respirez normalement.</item>
+        <item>Debout, montez un genou vers la taille, reposez-le et changez de côté. Gardez le buste droit. Une montée de genou compte pour une répétition.</item>
+        <item>Allongé sur le dos, genoux fléchis et pieds au sol, soulevez le bassin puis redescendez lentement. Contractez les fessiers sans cambrer.</item>
+        <item>Écartez simultanément pieds et bras, puis revenez au centre. Réceptionnez-vous souplement ; vous pouvez remplacer le saut par un pas de côté.</item>
+        <item>Descendez en squat, puis redressez-vous et montez sur la pointe des pieds. Gardez les talons au sol pendant la descente et les genoux dans l’axe des pieds.</item>
+        <item>Debout près d’un mur pour l’équilibre, montez sur la pointe des pieds puis reposez les talons lentement. Gardez les chevilles alignées.</item>
+        <item>Allongé sur le dos, genoux pliés, soulevez légèrement les épaules puis redescendez. Regardez vers le plafond sans tirer sur la nuque.</item>
+        <item>Allongé sur le ventre, bras le long du corps, soulevez légèrement poitrine et mains puis reposez-les. Gardez la nuque longue et ne forcez pas le bas du dos.</item>
+        <item>Reculez un pied, fléchissez les deux genoux puis revenez debout. Gardez le buste droit. Alternez les jambes ; chaque fente compte pour une répétition.</item>
+        <item>En position de demi-squat, faites un pas de côté puis rapprochez l’autre pied. Alternez les directions en gardant les genoux souples. Chaque pas compte.</item>
+        <item>En planche, ramenez un genou vers la poitrine puis reposez-le et changez de jambe. Gardez le dos stable. Chaque montée compte pour une répétition.</item>
+        <item>Debout, tenez-vous à un support et levez une jambe sur le côté sans pencher le buste, puis reposez-la. Faites le nombre indiqué sur chaque jambe.</item>
+        <item>En appui sur les mains et les genoux, alignez épaules, bassin et genoux. Fléchissez les bras puis repoussez le sol sans creuser le dos.</item>
+        <item>Faites un grand pas de côté, fléchissez la jambe qui se déplace et revenez au centre. Gardez l’autre jambe allongée et le dos droit. Alternez ; chaque fente compte.</item>
+        <item>Sur le dos, un pied au sol et l’autre jambe levée, soulevez le bassin puis redescendez sans tourner les hanches. Faites le nombre indiqué de chaque côté.</item>
+        <item>Descendez en squat, marquez une courte pause puis remontez. Gardez les talons au sol, le dos droit et les genoux dans l’axe des pieds.</item>
+        <item>En planche, touchez une épaule avec la main opposée puis reposez-la. Alternez en gardant le bassin stable. Chaque toucher compte ; posez les genoux si besoin.</item>
+        <item>Faites un pas latéral, passez l’autre pied derrière, puis changez de côté. Fléchissez légèrement les genoux ; ajoutez un petit saut si vous êtes à l’aise. Chaque pas compte.</item>
+        <item>Descendez en squat puis, en remontant, donnez un coup de poing devant vous sans bloquer le coude. Alternez les bras et gardez le ventre engagé.</item>
+        <item>Debout, pieds à largeur des épaules, asseyez-vous vers l’arrière puis remontez. Gardez les talons au sol, le dos droit et les genoux dans l’axe des pieds.</item>
+    </string-array>
+</resources>
